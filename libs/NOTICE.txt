@@ -1,0 +1,5 @@
+jump3r 1.0.5 (de.sciss:jump3r, Maven Central, sha1 ec304aa75fbe67421c79a171052bec4db3ae5b7b)
+Pure-Java port of the LAME MP3 encoder, LGPL 2.1.
+jump3r-core.jar = same jar with de/sciss/jump3r/lowlevel removed
+(that package depends on javax.sound, absent on Android; the app wires
+the LAME core modules directly in AudioCompressor.java).
